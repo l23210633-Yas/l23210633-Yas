@@ -1,16 +1,42 @@
-## Hi there 👋
+# 👩‍💻 Yenifer Yasmin Nal Facundo
 
-<!--
-**l23210633-Yas/l23210633-Yas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hola, soy **Yenifer Yasmin Nal Facundo**, estudiante de **Ingeniería en Sistemas Computacionales** en el **Instituto Tecnológico de Tijuana**.  
+Actualmente curso el **séptimo semestre**.
 
-Here are some ideas to get you started:
+Me interesa el desarrollo de software, la programación y el aprendizaje continuo en tecnologías relacionadas con sistemas computacionales.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tecnologías que utilizo
+
+- 💻 Lenguajes: C, C++, Python, Java
+- 🧠 Ensamblador básico (8-bit)
+- 🌐 HTML y Markdown
+- ⚙️ Git y GitHub
+- 🔧 Simulación electrónica (Tinkercad)
+
+---
+
+## 📂 Proyectos destacados
+
+- 🔹 **Simulación de circuito con LED y resistencia**  
+  Práctica para analizar la corriente y proteger componentes electrónicos.
+
+- 🔹 **Programa en ensamblador 8-bit**  
+  Ejercicio que detecta si un número es par o impar y realiza operaciones.
+
+- 🔹 **Investigación de Lenguajes y Autómatas**  
+  Línea del tiempo sobre la evolución de los lenguajes de programación.
+
+---
+
+## 📊 Estadísticas de GitHub
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=TUUSUARIO&show_icons=true&theme=tokyonight)
+
+---
+
+## 📫 Contacto
+
+- 🎓 Instituto Tecnológico de Tijuana
+- 💻 Estudiante de Ingeniería en Sistemas Computacionales
